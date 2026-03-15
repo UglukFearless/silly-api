@@ -1,0 +1,48 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Debug files
+Debug/
+Release/
+
+# Publish
+publish/
+
+# NuGet
+*.nupkg
+
+# ASP.NET Core
+appsettings.Development.json
+secrets.json
+rpswa.dswa.cache.json
+
+# Logs and databases
+*.log
+*.db
+*.sqlite
+
+# Static assets
+node_modules/
+wwwroot/lib/
+wwwroot/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+
+# Other
+*.userprefs

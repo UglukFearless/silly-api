@@ -1,0 +1,36 @@
+﻿:root {
+    --custom-fuck-color: #c62828;
+    --custom-fuck-text: #ffffff;
+    --custom-fuck-soft: #fdeaea;
+    --custom-fuck-soft-2: #f9dede;
+}
+
+.opblock.opblock-post.opblock-custom-verb-fuck {
+    border-color: var(--custom-fuck-color);
+    background: var(--custom-fuck-soft);
+}
+
+/*.opblock.opblock-post.opblock-custom-verb-fuck > .opblock-summary {
+    border-color: var(--custom-fuck-color);
+    background: var(--custom-fuck-soft);
+}*/
+
+.opblock.opblock-post.opblock-custom-verb-fuck .opblock-section-header {
+    background: var(--custom-fuck-soft-2);
+}
+
+.swagger-ui .opblock.opblock-post.opblock-custom-verb-fuck .tab-header .tab-item.active h4 span:after {
+    background: var(--custom-fuck-color);
+}
+
+.opblock.opblock-custom-verb-fuck .opblock-summary-method,
+.opblock-summary-method.custom-verb-method {
+    background: var(--custom-fuck-color) !important;
+    color: var(--custom-fuck-text) !important;
+    min-width: 78px;
+}
+
+.response-col_status {
+    color: var(--custom-fuck-color);
+    font-weight: 600;
+}
